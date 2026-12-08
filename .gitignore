@@ -26,3 +26,6 @@ node_modules/
 .claude/settings.local.json
 .ruff_cache/
 .pytest_cache/
+
+# Claude 계획 파일(.claude/plans)은 커밋하지 않는다
+.claude/plans/
